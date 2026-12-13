@@ -1,3 +1,7 @@
+import matplotlib.pyplot as plt
+import pandas as pd
+import seaborn as sns
+import torch
 from sklearn.metrics import (
     classification_report,
     confusion_matrix,
@@ -5,6 +9,8 @@ from sklearn.metrics import (
     precision_score,
     recall_score,
 )
+from tqdm import tqdm
+
 
 def get_metrics(model, dataloader, model_name, class_names, device, save_fig=True):
     model.eval()
